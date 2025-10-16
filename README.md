@@ -108,5 +108,3 @@ Notes
 The project highlights vulnerabilities in Bangladesh’s stock market, emphasizing the need for smart portfolio decisions to minimize capital loss.
 For collaboration or inquiries, contact the contributors via LinkedIn or GitHub.
 
-License
-This project is licensed under the MIT License. Feel free to use and share with attribution.
